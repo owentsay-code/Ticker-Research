@@ -1,0 +1,15 @@
+{
+  "growth_haircut_pp": 5.0,
+  "wacc_pct": 11.5,
+  "mechanism": "A delay in AI infrastructure procurement by cloud service providers, driven by a demand for demonstrable ROI, creates a cyclical slowdown in hardware orders, while heightened uncertainty regarding the long-term scalability of AI economics increases the equity risk premium.",
+  "source_quote": "cloud customers postpone AI infrastructure orders and require more evidence of economic returns",
+  "assumptions": [
+"A 5.0 percentage point reduction in annual growth rates is assumed to reflect the impact of postponed orders.",
+"An increase in WACC to 11.5% is assumed to represent a higher discount rate due to increased economic uncertainty."
+  ],
+  "uncertainties": [
+"The specific duration of the postponement by cloud customers.",
+"The magnitude of the required evidence for economic returns.",
+"The exact degree of correlation between customer sentiment and long-term terminal growth rates."
+  ]
+}

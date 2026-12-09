@@ -1,0 +1,72 @@
+test_ai_review_is_bound_to_each_response (test_system.SystemTests.test_ai_review_is_bound_to_each_response) ... 2026-12-08 21:06:03.997 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR
+test_app_and_strict_reserve (test_system.SystemTests.test_app_and_strict_reserve) ... 2026-12-08 21:06:45.812 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ERROR
+test_bad_price_rejected (test_system.SystemTests.test_bad_price_rejected) ... ok
+test_base_reproduces_prior_investment (test_system.SystemTests.test_base_reproduces_prior_investment) ... ok
+test_cross_component_contradiction (test_system.SystemTests.test_cross_component_contradiction) ... ok
+test_guard_rejects_bad_quote_units_bool (test_system.SystemTests.test_guard_rejects_bad_quote_units_bool) ... ok
+test_literal_reserve (test_system.SystemTests.test_literal_reserve) ... ok
+test_rejected_output_preserved (test_system.SystemTests.test_rejected_output_preserved) ... ok
+test_shared_input_nonfinite (test_system.SystemTests.test_shared_input_nonfinite) ... ok
+
+======================================================================
+ERROR: test_ai_review_is_bound_to_each_response (test_system.SystemTests.test_ai_review_is_bound_to_each_response)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/owentsay/Documents/Codex/Capstone_Integrated_Finance/tests/test_system.py", line 46, in test_ai_review_is_bound_to_each_response
+    at=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=30)
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/app_test.py", line 801, in run
+    return self._tree.run(timeout=timeout)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/element_tree.py", line 4251, in run
+    result = self._runner._run(widget_states, timeout=timeout)
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/app_test.py", line 698, in _run
+    self._tree = script_runner.run(
+                 ~~~~~~~~~~~~~~~~~^
+        widget_state,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        context_info=context_info,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/local_script_runner.py", line 198, in run
+    require_widgets_deltas(self, timeout)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/local_script_runner.py", line 266, in require_widgets_deltas
+    raise RuntimeError(err_string)
+RuntimeError: AppTest script run timed out after 30(s)
+
+======================================================================
+ERROR: test_app_and_strict_reserve (test_system.SystemTests.test_app_and_strict_reserve)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/owentsay/Documents/Codex/Capstone_Integrated_Finance/tests/test_system.py", line 38, in test_app_and_strict_reserve
+    at=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=20)
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/app_test.py", line 801, in run
+    return self._tree.run(timeout=timeout)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/element_tree.py", line 4251, in run
+    result = self._runner._run(widget_states, timeout=timeout)
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/app_test.py", line 698, in _run
+    self._tree = script_runner.run(
+                 ~~~~~~~~~~~~~~~~~^
+        widget_state,
+        ^^^^^^^^^^^^^
+    ...<3 lines>...
+        context_info=context_info,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/local_script_runner.py", line 198, in run
+    require_widgets_deltas(self, timeout)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/private/tmp/capstone-dec8-venv/lib/python3.14/site-packages/streamlit/testing/v1/local_script_runner.py", line 266, in require_widgets_deltas
+    raise RuntimeError(err_string)
+RuntimeError: AppTest script run timed out after 20(s)
+
+----------------------------------------------------------------------
+Ran 9 tests in 63.920s
+
+FAILED (errors=2)

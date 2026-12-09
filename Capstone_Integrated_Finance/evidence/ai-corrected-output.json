@@ -1,0 +1,17 @@
+{
+  "growth_haircut_pp": 5.0,
+  "wacc_pct": 11.5,
+  "mechanism": "The narrative establishes the possibility of deferred hardware procurement due to ROI scrutiny; however, a cyclical growth slowdown and a higher discount rate are inferred hypothetical consequences rather than established facts.",
+  "source_quote": "cloud customers postpone AI infrastructure orders and require more evidence of economic returns",
+  "assumptions": [
+"The selection of a 5.0 percentage point growth haircut is an analyst-defined stress parameter.",
+"The application of this haircut across all five years of the forecast is an analyst-defined assumption.",
+"The selection of an 11.5% WACC is an analyst-defined stress parameter.",
+"The assumption that customer postponement correlates to a specific contraction in growth rates."
+  ],
+  "uncertainties": [
+"The narrative does not establish the direction or magnitude of any change to the discount rate.",
+"The narrative does not define the duration or persistence of order postponements.",
+"The narrative does not specify the temporal scope of the described customer behavior."
+  ]
+}

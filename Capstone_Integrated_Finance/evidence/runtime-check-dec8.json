@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "status": "PASS",
+  "environment": "Fresh Python 3.14 environment, pinned dependencies, fully local project copy",
+  "elapsed_runtime_check_seconds": 1.766,
+  "checks": [
+    "Baseline ready with expected value",
+    "Growth stress propagates to infeasibility",
+    "Reviewed Purdue proposal produces 24.6% cap"
+  ],
+  "first_failure": "Original cloud-backed source UI timed out; copied locally before this successful run.",
+  "reviewer": "Codex agent; not an independent human reviewer",
+  "visible_output": "outputs/visible-output.md"
+}

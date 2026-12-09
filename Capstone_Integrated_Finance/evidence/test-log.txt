@@ -1,0 +1,14 @@
+test_app_and_strict_reserve (test_system.SystemTests.test_app_and_strict_reserve) ... 2026-12-01 13:47:42.468 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_bad_price_rejected (test_system.SystemTests.test_bad_price_rejected) ... ok
+test_base_reproduces_prior_investment (test_system.SystemTests.test_base_reproduces_prior_investment) ... ok
+test_cross_component_contradiction (test_system.SystemTests.test_cross_component_contradiction) ... ok
+test_guard_rejects_bad_quote_units_bool (test_system.SystemTests.test_guard_rejects_bad_quote_units_bool) ... ok
+test_literal_reserve (test_system.SystemTests.test_literal_reserve) ... ok
+test_rejected_output_preserved (test_system.SystemTests.test_rejected_output_preserved) ... ok
+test_shared_input_nonfinite (test_system.SystemTests.test_shared_input_nonfinite) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 1.432s
+
+OK

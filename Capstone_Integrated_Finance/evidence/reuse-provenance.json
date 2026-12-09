@@ -1,0 +1,37 @@
+[
+  {
+    "source": "Project2_Cedar_Grove/engine.py",
+    "copy": "reused/investment.py",
+    "sha256": "3836d22ff075d450d83a86745f2cd9891eb20f114582c7256173ce2d5ad22fea"
+  },
+  {
+    "source": "Project2_Cedar_Grove/data/prices.csv",
+    "copy": "reused/data/prices.csv",
+    "sha256": "26e2b2552b4ff99d55815895e5d18aeef07115cc74b3373f3745fd6815d09066"
+  },
+  {
+    "source": "Project1_NVDA_Submission/03_Repository_Visible_Output/app/nvidia_proforma.py",
+    "copy": "reused/corporate.py",
+    "sha256": "e67c6b46810f1df3a63c9c4dc1fb32ec075d23deec816fd9e2289197c5251be4"
+  },
+  {
+    "source": "Project2_Cedar_Grove/docs/lab13-mandate.md",
+    "copy": "docs/original-mandate.md",
+    "sha256": "c8aaf050316bf880b3b8e6514338ba196993ae1da4e93290a4a56001a27590bc"
+  },
+  {
+    "source": "Project2_Cedar_Grove/docs/signal-data-card.md",
+    "copy": "docs/original-signal-data-card.md",
+    "sha256": "6494356cac98d289abd11f795c115d18a0d45df5c40028ed1e3673047128aa48"
+  },
+  {
+    "source": "Project2_Cedar_Grove/docs/original-data-notes.md",
+    "copy": "docs/original-data-notes.md",
+    "sha256": "02f03fb46abe76314f7d6d95c85594f7479be5e8c89caadd0cbfaa5e39a66baf"
+  },
+  {
+    "source": "Project1_NVDA_Submission/07_Validation_AI_Record/course_sources/major-project-student-checklist.md",
+    "copy": "docs/prior-student-checklist.md",
+    "sha256": "516f992a9789306f0dbb21f6f2009c13897219a733ebfbb94adf8e1c64b9b1a8"
+  }
+]
