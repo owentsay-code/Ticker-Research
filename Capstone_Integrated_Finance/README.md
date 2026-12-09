@@ -57,4 +57,6 @@ Data boundary: corporate assumptions inherited from September 24, 2026 course wo
 
 Purdue API setup: set `GENAI_API_KEY` and `GENAI_MODEL` in the launching terminal; `.env.example` is documentation, not an auto-loaded file. Never commit credentials. The manual protocol records the actual access failure, exact prompts, responses and review. Consult [RCAC's API guide](https://docs.rcac.purdue.edu/services/genai/api/).
 
-The locked record is complete. The package is not submission-complete until GitHub publication, video URLs, actual transcripts and Brightspace attachments are complete. No grade is guaranteed. Editions A/B are not submitted under the current assignment.
+The locked record is complete. The package is not submission-complete until video URLs, actual transcripts and Brightspace attachments are complete. No grade is guaranteed. Editions A/B are not submitted under the current assignment.
+
+The app and written evidence were published on December 8, 2026 in commit `b232911af22bd72a088dfbcb5c2cc0796df05505`. See [START_HERE.md](START_HERE.md) for the remaining recording/submission steps.

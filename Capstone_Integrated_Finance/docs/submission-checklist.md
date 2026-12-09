@@ -11,7 +11,7 @@
 | Cross-component contradiction/failure test | Executed growth stress and invalid shared-input tests |
 | Two-part recommendation, limits, reversal triggers | README, memo and app |
 | Opening statements | README, memo, launch post and each recording script; verify recordings |
-| Accessible GitHub repository | PENDING publication of this capstone folder |
+| Accessible GitHub repository | Published December 8, 2026, commit b232911; final freeze awaits videos/transcripts |
 | Memo and validation Markdown | Prepared in docs; same files must be attached to Brightspace |
 | Three YouTube videos with face, captions/transcripts | PENDING recording/upload; scripts are not transcripts |
 | Video 1 <=6:00, Video 2 <=10:00, Video 3 <=8:00 | PENDING actual durations and timestamp verification |

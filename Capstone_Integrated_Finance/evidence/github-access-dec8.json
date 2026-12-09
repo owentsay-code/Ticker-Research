@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-08",
+  "method": "Unauthenticated HTTPS requests to raw content for each unique manifest GitHub location",
+  "results": [
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/README.md",
+      "status": 200,
+      "bytes": 4853
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/ai_component.py",
+      "status": 200,
+      "bytes": 4485
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/current-student-checklist.md",
+      "status": 200,
+      "bytes": 3337
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/decision-memo.md",
+      "status": 200,
+      "bytes": 4036
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/launch-post.md",
+      "status": 200,
+      "bytes": 5581
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/recording-status.md",
+      "status": 200,
+      "bytes": 1160
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/validation-and-ai-use.md",
+      "status": 200,
+      "bytes": 9844
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/evidence/ai-interaction.json",
+      "status": 200,
+      "bytes": 8111
+    },
+    {
+      "url": "https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/outputs/visible-output.md",
+      "status": 200,
+      "bytes": 838
+    }
+  ]
+}
