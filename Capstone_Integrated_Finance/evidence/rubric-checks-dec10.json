@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-10T15:36:39.771045+00:00",
+  "reviewer": "Codex agent",
+  "checks": [
+    "SGOV: all 60 CSV observations match saved raw adjusted close",
+    "VGIT: all 60 CSV observations match saved raw adjusted close",
+    "VCIT: all 60 CSV observations match saved raw adjusted close",
+    "ACWI: all 60 CSV observations match saved raw adjusted close",
+    "All seven preserved source hashes match",
+    "Synthetic known answer: 7.75% net, 10% volatility; concentration rejected",
+    "Year-one FCFF agrees with independently substituted arithmetic",
+    "Higher transmission never relaxes the cap at a fixed loss budget"
+  ],
+  "transmission_budget_sensitivity": [
+    {
+      "transmission": 0,
+      "loss_budget": 0.02,
+      "cap": 0.4,
+      "feasible": 14
+    },
+    {
+      "transmission": 0,
+      "loss_budget": 0.04,
+      "cap": 0.4,
+      "feasible": 14
+    },
+    {
+      "transmission": 0,
+      "loss_budget": 0.08,
+      "cap": 0.4,
+      "feasible": 14
+    },
+    {
+      "transmission": 0.25,
+      "loss_budget": 0.02,
+      "cap": 0.15100026715843437,
+      "feasible": 0
+    },
+    {
+      "transmission": 0.25,
+      "loss_budget": 0.04,
+      "cap": 0.30200053431686874,
+      "feasible": 0
+    },
+    {
+      "transmission": 0.25,
+      "loss_budget": 0.08,
+      "cap": 0.4,
+      "feasible": 14
+    },
+    {
+      "transmission": 0.5,
+      "loss_budget": 0.02,
+      "cap": 0.07550013357921719,
+      "feasible": 0
+    },
+    {
+      "transmission": 0.5,
+      "loss_budget": 0.04,
+      "cap": 0.15100026715843437,
+      "feasible": 0
+    },
+    {
+      "transmission": 0.5,
+      "loss_budget": 0.08,
+      "cap": 0.30200053431686874,
+      "feasible": 0
+    },
+    {
+      "transmission": 1,
+      "loss_budget": 0.02,
+      "cap": 0.03775006678960859,
+      "feasible": 0
+    },
+    {
+      "transmission": 1,
+      "loss_budget": 0.04,
+      "cap": 0.07550013357921719,
+      "feasible": 0
+    },
+    {
+      "transmission": 1,
+      "loss_budget": 0.08,
+      "cap": 0.15100026715843437,
+      "feasible": 0
+    }
+  ],
+  "investment_stresses": {
+    "Base": {
+      "feasible": 14,
+      "candidate": {
+        "weights": {
+          "SGOV": 0.4,
+          "VGIT": 0.2,
+          "VCIT": 0.0,
+          "ACWI": 0.4
+        },
+        "net_return": 0.05730865608468278,
+        "volatility": 0.06714284804417818,
+        "proxy_reserve": 0.4,
+        "strict_reserve": 0.0,
+        "liquid_share": 1.0,
+        "target": 0.055,
+        "checks": {
+          "Fully invested": true,
+          "Long-only": true,
+          "Diversified fund cap": true,
+          "Reserve under selected interpretation": true,
+          "Normal-market five-day liquidity (assumed)": true,
+          "Research net return floor": true,
+          "Research signal equity cap": true
+        },
+        "modeled_pass": true,
+        "mandate_verdict": "FAIL",
+        "mandate_failures": [
+          "Reserve: 0% in cash/direct bills versus required reserve",
+          "Benchmark and risk policy not approved",
+          "Turnover, actual liquidity and payout controls unverified"
+        ]
+      }
+    },
+    "Equity estimate -2 pp": {
+      "feasible": 0,
+      "candidate": null
+    },
+    "36-return window": {
+      "feasible": 324,
+      "candidate": {
+        "weights": {
+          "SGOV": 0.4,
+          "VGIT": 0.4,
+          "VCIT": 0.1,
+          "ACWI": 0.1
+        },
+        "net_return": 0.055612530551369,
+        "volatility": 0.032368447635670025,
+        "proxy_reserve": 0.4,
+        "strict_reserve": 0.0,
+        "liquid_share": 1.0,
+        "target": 0.055,
+        "checks": {
+          "Fully invested": true,
+          "Long-only": true,
+          "Diversified fund cap": true,
+          "Reserve under selected interpretation": true,
+          "Normal-market five-day liquidity (assumed)": true,
+          "Research net return floor": true,
+          "Research signal equity cap": true
+        },
+        "modeled_pass": true,
+        "mandate_verdict": "FAIL",
+        "mandate_failures": [
+          "Reserve: 0% in cash/direct bills versus required reserve",
+          "Benchmark and risk policy not approved",
+          "Turnover, actual liquidity and payout controls unverified"
+        ]
+      }
+    },
+    "Cost 50 bps/year": {
+      "feasible": 5,
+      "candidate": {
+        "weights": {
+          "SGOV": 0.4,
+          "VGIT": 0.15,
+          "VCIT": 0.05,
+          "ACWI": 0.4
+        },
+        "net_return": 0.055249001557177865,
+        "volatility": 0.06856980592184092,
+        "proxy_reserve": 0.4,
+        "strict_reserve": 0.0,
+        "liquid_share": 1.0,
+        "target": 0.055,
+        "checks": {
+          "Fully invested": true,
+          "Long-only": true,
+          "Diversified fund cap": true,
+          "Reserve under selected interpretation": true,
+          "Normal-market five-day liquidity (assumed)": true,
+          "Research net return floor": true,
+          "Research signal equity cap": true
+        },
+        "modeled_pass": true,
+        "mandate_verdict": "FAIL",
+        "mandate_failures": [
+          "Reserve: 0% in cash/direct bills versus required reserve",
+          "Benchmark and risk policy not approved",
+          "Turnover, actual liquidity and payout controls unverified"
+        ]
+      }
+    },
+    "Fund cap 30%": {
+      "feasible": 0,
+      "candidate": null
+    },
+    "Strict reserve eligibility": {
+      "feasible": 0,
+      "candidate": null
+    },
+    "Combined adverse": {
+      "feasible": 34,
+      "candidate": {
+        "weights": {
+          "SGOV": 0.3,
+          "VGIT": 0.3,
+          "VCIT": 0.25,
+          "ACWI": 0.15
+        },
+        "net_return": 0.06105796735726043,
+        "volatility": 0.04169610106375432,
+        "proxy_reserve": 0.3,
+        "strict_reserve": 0.0,
+        "liquid_share": 1.0,
+        "target": 0.055,
+        "checks": {
+          "Fully invested": true,
+          "Long-only": true,
+          "Diversified fund cap": true,
+          "Reserve under selected interpretation": true,
+          "Normal-market five-day liquidity (assumed)": true,
+          "Research net return floor": true,
+          "Research signal equity cap": true
+        },
+        "modeled_pass": true,
+        "mandate_verdict": "FAIL",
+        "mandate_failures": [
+          "Reserve: 0% in cash/direct bills versus required reserve",
+          "Benchmark and risk policy not approved",
+          "Turnover, actual liquidity and payout controls unverified"
+        ]
+      }
+    }
+  },
+  "illustrative_joint_shock": {
+    "losses": {
+      "SGOV": 0.01,
+      "VGIT": 0.05,
+      "VCIT": 0.08,
+      "ACWI": 0.2
+    },
+    "baseline_portfolio_loss": 0.09400000000000001,
+    "exceeds_proposed_4pct_budget": true
+  },
+  "limitations": "Scenario shocks are illustrative, not calibrated probabilities or a backtest. No locked experiment rerun."
+}

@@ -20,6 +20,6 @@
 | Manifest GitHub links except videos | Planned links supplied; freeze and verify after publication |
 | Brightspace deadline/points header | 400 points per supplied assignment; student reports Thursday, December 10, 2026, 11:59 p.m. (reported December 8; header not independently captured) |
 
-Current course checklist retrieved from the course repository on December 1, 2026. Its opening explicitly supersedes older PDF/Edition instructions: Markdown; no Edition A/B submissions; YouTube links. No newer capstone checklist was found in local text search or the user's public repository inventory. Ranked tiers were not supplied and must be checked before submission.
+Current course checklist retrieved from the course repository on December 1, 2026. Its opening explicitly supersedes older PDF/Edition instructions: Markdown; no Edition A/B submissions; YouTube links. No newer capstone checklist was found in local text search or the user's public repository inventory. The student supplied rubric tiers on December 10: Decision-ready 360, Strong 340, Developing 280, Minimal 160 (out of 400).
 
-Locked prediction, remote verification, run and comparison are complete. Remaining sequence: student reviews/adopts analysis → final cold-run and publication checks → record videos and actual transcripts → freeze and verify all manifest links → attach identical Markdown files to Brightspace and retain receipt.
+Locked prediction, remote verification, run and comparison are complete. Remaining sequence: record videos and actual transcripts → freeze and verify all manifest links → attach identical Markdown files to Brightspace and retain receipt.

@@ -1,13 +1,13 @@
 # Capstone video scripts and screen directions
 
-Prepared December 9, 2026. These are AI-assisted recording scripts, not transcripts of completed recordings. Read and understand the reasoning, then use wording you can explain. Only the paragraphs marked **SAY** are narration; all other text is a production direction. Timing is approximate and includes screen changes. Rehearse once and check your actual duration.
+Prepared December 9, 2026; interface labels and evidence updated December 10. These are AI-assisted recording scripts, not transcripts of completed recordings. Read and understand the reasoning, then use wording you can explain. Only the paragraphs marked **SAY** are narration; all other text is a production direction. Timing is approximate and includes screen changes. Rehearse once and check your actual duration.
 
 ## Recording setup — do this before all three videos
 
 - Record your screen with your face visible in a small camera overlay. Keep the overlay away from the app sidebar, top metrics, and text being discussed. Enlarge browser text enough to read it in the recording.
 - Keep these directions on a second screen, phone, or printed pages. Record the app/document window so the script is not covering your evidence.
 - Turn off notifications. Use the saved public evidence files below; you do not need to show account settings or make a new Purdue API call.
-- **Browser tab** means a tab across the top of your browser. **App workspace** means one of the three buttons inside the app: **Committee**, **AI scenario review**, or **Evidence**. Evidence contains document expanders; it does not contain separate tabs for tests or the locked result.
+- **Browser tab** means a tab across the top of your browser. **App workspace** means one of the three buttons inside the app: **Committee**, **Scenario analysis**, or **Evidence**. Evidence contains document expanders; it does not contain separate tabs for tests or the locked result.
 - Open the app using the project README. Normal launch: in Terminal, `cd /Users/owentsay/Documents/Codex/Capstone_Integrated_Finance`, then `bash run.sh`. Wait for the Local URL and open it. If macOS has offloaded files, download the folder before recording. An already-tested local copy exists at `/private/tmp/capstone-dec8-verified`; it can be launched with `/private/tmp/capstone-dec8-venv/bin/python -m streamlit run /private/tmp/capstone-dec8-verified/app.py`. Temporary paths are a convenience on this machine, not the public setup instructions.
 - Before each video, select **Committee** and restore the baseline below. If the sidebar is collapsed, expand it. Enter a number, then press Enter or click out of the field so the app updates.
 
@@ -34,7 +34,7 @@ Open only the tabs needed for that video, in the listed order. The GitHub links 
 | AI ORIGINAL | [Original Purdue response](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/evidence/ai-original-output.json) |
 | AI CHALLENGE | [Saved challenge prompt](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/evidence/ai-challenge-prompt.txt) |
 | AI CORRECTED | [Corrected Purdue response](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/evidence/ai-corrected-output.json) |
-| TESTS | [Final December 8 test log](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/evidence/test-log-final-dec8.txt) |
+| TESTS | [Final December 10 test log](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/evidence/test-log-final-dec10.txt) |
 | PREDICTION | [Immutable pre-run prediction](https://github.com/owentsay-code/Ticker-Research/blob/a90adb838141824fdb2eff01b6986a0e50afa44f/Capstone_Integrated_Finance/docs/locked-prediction.md) |
 | LOCKED RESULT | [Completed locked result and comparison](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/locked-result.md) |
 | METHODS | [Methods and integration formulas](https://github.com/owentsay-code/Ticker-Research/blob/main/Capstone_Integrated_Finance/docs/methods.md) |
@@ -63,7 +63,7 @@ Open browser tabs in this order: **README → APP → AI ORIGINAL → AI CHALLEN
 
 ### 2. What the AI actually did — approximately 0:55–1:35
 
-**SHOW:** Browser tab **APP** → app workspace **AI scenario review**. Show **Source narrative**, then expand **Exact prompt**. Leave the source narrative unchanged.
+**SHOW:** Browser tab **APP** → app workspace **Scenario analysis**. Show **Source narrative**, then expand **Exact prompt**. Leave the source narrative unchanged.
 
 **SAY:**
 
@@ -85,13 +85,13 @@ Open browser tabs in this order: **README → APP → AI ORIGINAL → AI CHALLEN
 
 ### 4. Show rejection and the review gate — approximately 2:30–3:40
 
-**SHOW:** **APP → AI scenario review**. In **Model ID for a manual interaction**, enter `demonstration-invalid-quote`. Paste the deliberately invalid JSON from this guide into **Manual route: paste the complete AI JSON output**. Click **Validate pasted output**. Scroll to the displayed record and point to `guard: REJECT` and `guard_reason: Quote is absent from source.`
+**SHOW:** **APP → Scenario analysis**. In **Model ID for a manual interaction**, enter `demonstration-invalid-quote`. Paste the deliberately invalid JSON from this guide into **Manual route: paste the complete AI JSON output**. Click **Validate pasted output**. Scroll to the displayed record and point to `guard: REJECT` and `guard_reason: Quote is absent from source.`
 
 **SAY:**
 
 > This is a deliberately altered demonstration, not an authentic AI response. I inserted a quotation that is absent from the source. The guard rejects it, and the scenario cannot be applied. The guard also checks fields, numerical bounds, and data types. Those checks detect structural problems, but they cannot establish whether the financial reasoning is sound.
 
-**SHOW:** Click **Load recorded Purdue response for review**. Scroll below the JSON to the blank review field, unchecked approval box, and disabled **Apply reviewed scenario** button. Do not fill the review or apply it in this video.
+**SHOW:** Click **Load recorded Purdue response**. Scroll below the JSON to the blank review field, unchecked approval box, and disabled **Apply scenario** button. Do not fill the review or apply it in this video.
 
 **SAY:**
 
@@ -133,7 +133,7 @@ Open **README → APP → METHODS → SYSTEM CODE → AI CODE → TESTS → PRED
 
 > I used OpenAI Codex, GPT-6, for implementation, testing, and drafting, and Purdue GenAI Studio’s Gemma model for narrative scenario interpretation. The analysis and decision are mine. Education, not investment advice.
 >
-> This is the integrated Cedar Grove application. The README specifies Python three-point-fourteen and the command bash run dot sh. That script installs the pinned dependencies and launches Streamlit. I have already started the app, and this is its local address. The ordinary calculations use the included frozen data and run without an API key. The app has three workspaces: Committee, AI scenario review, and Evidence.
+> This is the integrated Cedar Grove application. The README specifies Python three-point-fourteen and the command bash run dot sh. That script installs the pinned dependencies and launches Streamlit. I have already started the app, and this is its local address. The ordinary calculations use the included frozen data and run without an API key. The app has three workspaces: Committee, Scenario analysis, and Evidence.
 
 ### 2. Corporate model — approximately 0:55–1:55
 
@@ -175,7 +175,7 @@ Open **README → APP → METHODS → SYSTEM CODE → AI CODE → TESTS → PRED
 
 ### 5. AI input and application — approximately 4:15–5:45
 
-**SHOW:** Restore haircut to **0** on Committee. Open **AI CODE**, point to `interpret_scenario` and `validate_output`. Then **APP → AI scenario review**. Keep the default source narrative. Click **Load recorded Purdue response for review**. Scroll to the review controls.
+**SHOW:** Restore haircut to **0** on Committee. Open **AI CODE**, point to `interpret_scenario` and `validate_output`. Then **APP → Scenario analysis**. Keep the default source narrative. Click **Load recorded Purdue response**. Scroll to the review controls.
 
 **SAY:**
 
@@ -183,7 +183,7 @@ Open **README → APP → METHODS → SYSTEM CODE → AI CODE → TESTS → PRED
 >
 > I am loading the recorded Purdue response. It proposes a five-percentage-point growth haircut and eleven-point-five-percent WACC. The interpretation was corrected to acknowledge that the narrative does not establish those numbers or the direction of a discount-rate change. The source quote and numerical bounds pass the guard, but a person must still review the meaning and assumptions.
 
-**DO:** After you have reviewed and agree with it, enter your own review or adapt the AI-assisted review note below. Check **I checked source meaning, numerical assumptions and uncertainties**. Click **Apply reviewed scenario**. Open **Committee**, show WACC **11.5**, haircut **5**, effective cap about **24.6%**, and **0** feasible portfolios. Do not check the box merely to complete the recording.
+**DO:** After you have reviewed and agree with it, enter your own review or adapt the AI-assisted review note below. Check **I checked source meaning, numerical assumptions and uncertainties**. Click **Apply scenario**. Open **Committee**, show WACC **11.5**, haircut **5**, effective cap about **24.6%**, and **0** feasible portfolios. Do not check the box merely to complete the recording.
 
 **SAY:**
 
@@ -281,6 +281,8 @@ Open **APP → AI CORRECTED → LOCKED RESULT**. Restore the baseline. **The fir
 
 **SAY:**
 
+> The fund has a ten-year planning horizon and a rolling five-year return objective. Supplemental checks show that changing the estimation window changes the allocation substantially, and an illustrative joint fund shock loses nine-point-four percent. Those findings reinforce the need for revisions.
+>
 > My committee request is to authorize revisions and independent review. The system can support discussion today, but it should receive no allocation authority. Revisit that decision only when the reserve, policy, evidence, and operating conditions are met.
 
 ---

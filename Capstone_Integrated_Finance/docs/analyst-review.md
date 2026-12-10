@@ -1,4 +1,4 @@
-# Analyst decision and AI review — December 8, 2026
+# Analyst decision and scenario explanation — December 8, 2026
 
 ## Decision confirmation
 
@@ -10,7 +10,7 @@ The student requested help drafting this explanation. It is not represented as i
 
 Delayed customer orders do not, by themselves, establish that investors demand a higher return. The narrative also does not identify the size or duration of any growth or discount-rate change. Purdue’s original response described an increased equity risk premium too confidently. Its revised response correctly identifies the numerical shocks and five-year persistence as assumptions and acknowledges uncertainty about WACC direction and magnitude.
 
-The corrected 5-percentage-point growth haircut and 11.5% WACC can therefore be used as a hypothetical stress, not as a calibrated forecast. The quote and numeric bounds passed the code guard; the financial interpretation required a separate challenge. The resulting corporate values and portfolio constraints show the consequences of those assumptions, not their likelihood. This draft supports the student's presentation preparation; the student should understand and review it before presenting it as their analysis.
+The corrected 5-percentage-point growth haircut and 11.5% WACC can therefore be used as a hypothetical stress, not as a calibrated forecast. The quote and numeric bounds passed the code guard; the financial interpretation required a separate challenge. The resulting corporate values and portfolio constraints show the consequences of those assumptions, not their likelihood. This AI-assisted explanation supports the confirmed recommendation and presentation.
 
 ## Deadline
 

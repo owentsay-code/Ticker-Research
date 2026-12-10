@@ -4,9 +4,9 @@ Prepared December 1, 2026. This is an evidence record with explicit unfinished i
 
 ## Sources and boundary
 
-Project 1 corporate code and Project 2 investment code are copied unchanged under `reused/`. `evidence/reuse-provenance.json` records original local paths and hashes. Public Project 2 engine was compared byte-for-byte with the local source and matched. Corporate financial values are inherited course inputs; linked SEC/issuer sources exist inside the reused model, but this build does not assert that those values were independently reverified. Prices end September 2026 and the inherited information date is October 22, 2026. See original mandate/data cards and `docs/methods.md`.
+Project 1 corporate code and Project 2 investment code are copied unchanged under `reused/`. `evidence/reuse-provenance.json` records original local paths and hashes. Public Project 2 engine was compared byte-for-byte with the local source and matched. Corporate financial values are inherited course inputs; linked SEC/issuer sources exist inside the reused model, and a targeted December 8 primary-source spot-check is recorded in source-spot-check.md; it is not a full audit. Prices end September 2026 and the inherited information date is October 22, 2026. See original mandate/data cards and `docs/methods.md`.
 
-The current course checklist was downloaded from https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md. The assignment pasted by the student controls capstone-specific requirements. Editions A/B are not submitted. Due date and ranked tiers still require the current Brightspace header/course announcement.
+The current course checklist was downloaded from https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md. The assignment pasted by the student controls capstone-specific requirements. Editions A/B are not submitted. The student supplied the 400-point rubric on December 10: Decision-ready >=360, Strong >=340, Developing >=280, Minimal >=160. The due date remains student-reported.
 
 ## Reproduction and tests
 
@@ -18,7 +18,7 @@ Cross-component result: 20 pp annual growth haircut at unchanged 10% WACC gives 
 
 ## Named AI uses and dispositions
 
-OpenAI Codex (GPT-6), December 1, 2026: code integration, dependency setup, tests, documentation drafts, suggested locked experiment design, and review of Purdue output. The student must independently review/adopt conclusions; no claim is made that AI-generated prose was written without AI.
+OpenAI Codex (GPT-6), December 1, 2026: code integration, dependency setup, tests, documentation drafts, suggested locked experiment design, and review of Purdue output. The student confirmed the recommendation on December 8; no claim is made that AI-generated prose was written without AI.
 
 Purdue GenAI Studio, displayed model `gemma4:26b-a4b`, December 1, 2026: causal narrative interpretation into growth-haircut and WACC assumptions. API route named in manifest: `ai_component.py::interpret_scenario`; guard `validate_output`. API access without credentials returned HTTP 401. The authenticated browser manual route retained exact prompt, original output, challenge, revised output and validation. See `evidence/` files. This is a genuine model interaction, not a synthetic test fixture. The challenge was assistant-assisted, not represented as an AI-off student judgment.
 
@@ -73,3 +73,15 @@ A new AI response now clears the previous review and approval, and saved respons
 The initial December 8 UI checks timed out while macOS files were offloaded to iCloud. A fully local copy and fresh Python environment resolved this; the earlier failed log is retained. This is an agent-performed cold check, not an independent human reviewer attestation. The two locked artifacts were compared to the December 1 checkpoint hashes and remain byte-identical. The numerical engine and preserved original models were not changed.
 
 The final localhost runtime check also passed in 1.766 seconds: baseline output, cross-component infeasibility and the recorded Purdue scenario all rendered correctly. Evidence: `evidence/runtime-check-dec8.json`.
+
+## December 10 rubric audit
+
+The source-to-model map is in `data-lineage.md`. All 240 saved monthly prices match their raw adjusted-close observations, and all seven preserved provenance hashes match. `audit_checks.py` reproduces those checks, an independently substituted first-year FCFF answer, a synthetic 7.75% net-return / 10% volatility answer, and supplemental sensitivity results. See `evidence/rubric-checks-dec10.json`.
+
+For the existing 20 pp growth stress, 25% transmission and an 8% budget allow 14 research candidates; the default 50% transmission and 4% budget allow none. Zero transmission restores 14 candidates. This demonstrates dependence on the disputed mapping, not calibration of it. At a fixed budget, higher transmission never relaxes the cap in the tested cases.
+
+The standalone investment engine's 36-return window changes weights from 40/20/0/40 to 40/40/10/10 (SGOV/VGIT/VCIT/ACWI). Lowering the equity return estimate by 2 pp makes that engine infeasible; 50 bps costs leave five candidates. The inherited scenario named “Combined adverse” has 34 candidates because the shorter estimation window is not necessarily adverse; the label does not establish a worst case. These are robustness checks, not a holdout backtest.
+
+An illustrative joint shock of losses of 1% SGOV, 5% VGIT, 8% VCIT and 20% ACWI produces a 9.4% loss on baseline weights, exceeding the proposed 4% budget. These chosen losses have no assigned probability. The app's equity-only scenario is therefore not a comprehensive portfolio loss limit. This supports DEFER / REVISE and a requirement for approved multi-asset stress testing.
+
+After wording changes, all nine tests passed (1.120 seconds); static checking passed in three source files; the running app confirmed baseline and recorded-scenario application. Evidence: `test-log-final-dec10.txt`, `typecheck-dec10.txt`, `runtime-check-dec10.json`. These are agent-performed checks, not an independent human cold run. No numerical engine or original changed-input artifact was altered.

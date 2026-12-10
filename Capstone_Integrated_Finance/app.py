@@ -17,8 +17,8 @@ st.caption(EDUCATION)
 st.title('One committee. Two connected models.')
 st.write('NVIDIA operating stress → corporate value decline → hypothetical equity loss → Cedar Grove allocation constraint')
 st.warning('Frozen educational research. REVISE the system before decision use. DEFER implementation; 0% delegated to this process.')
-page=st.segmented_control('Workspace',['Committee','AI scenario review','Evidence'],default='Committee',key='page')
-if page=='AI scenario review':
+page=st.segmented_control('Workspace',['Committee','Scenario analysis','Evidence'],default='Committee',key='page')
+if page=='Scenario analysis':
     st.subheader('Interpret a narrative, then challenge it')
     st.write('AI proposes the causal interpretation and stress assumptions. The guard checks structure, units and quotations; you must check meaning. No output is applied automatically.')
     narrative=st.text_area('Source narrative',DEFAULT_NARRATIVE,height=150,key='narrative')
@@ -33,7 +33,7 @@ if page=='AI scenario review':
             except Exception as exc:
                 st.session_state['record']=None
                 st.error(f'AI unavailable ({type(exc).__name__}). Check credentials/model or use the manual protocol. No scenario applied.')
-        if st.button('Load recorded Purdue response for review',key='load_ai'):
+        if st.button('Load recorded Purdue response',key='load_ai'):
             saved=json.loads((Path(__file__).parent/'evidence/ai-interaction.json').read_text())
             saved['validated']=validate_output(saved['raw_output'],saved['narrative'])
             saved['guard']='PASS'
@@ -49,7 +49,7 @@ if page=='AI scenario review':
         review=st.text_area('Your challenge, correction and validation (required)',key='review')
         approved=st.checkbox('I checked source meaning, numerical assumptions and uncertainties',key='approved')
         review_valid=current and record['guard']=='PASS' and approved and len(review.strip())>=30
-        if st.button('Apply reviewed scenario',disabled=not review_valid,key='apply_ai'):
+        if st.button('Apply scenario',disabled=not review_valid,key='apply_ai'):
             st.session_state['wacc']=float(record['validated']['wacc_pct'])
             st.session_state['haircut']=float(record['validated']['growth_haircut_pp'])
             st.session_state['applied_record']={**record,'human_review':review,'human_approved':True}
@@ -93,12 +93,12 @@ else:
     else: st.error('No feasible portfolio on the 5-percentage-point grid. Do not loosen constraints to manufacture a recommendation.')
     st.error('Literal mandate FAIL: no cash/direct-bill reserve; benchmark, risk policy and operational controls remain unapproved or unverified.')
     st.subheader('Committee conditions and reversals')
-    st.write('DEFER investment implementation. REVISE system use. Reconsider only after a real reserve implementation, approved benchmark and loss policy, defensible stress transmission, refreshed verified data, validated AI evidence, and an independently reproduced locked experiment.')
+    st.write('DEFER investment implementation. REVISE system use. Reconsider only after a real reserve implementation, approved benchmark and loss policy, defensible stress transmission, refreshed verified data, documented operating controls, and independent reproduction. The required changed-input experiment and documented AI correction are complete.')
     with st.expander('Corporate statements and integration detail'):
         st.dataframe(pd.DataFrame(r['corporate_rows'])[['year','revenue','ebit','fcff','balance_gap']],hide_index=True,alt='Five projected annual operating periods, USD billions')
         st.json({k:r[k] for k in ['inputs','corporate_value_decline','equity_scenario_loss','corporate_equity_cap','signal_cap','effective_equity_cap','data_sha256']})
     applied=st.session_state.get('applied_record')
     if applied:
         matches=applied['validated']['wacc_pct']==st.session_state.wacc and applied['validated']['growth_haircut_pp']==st.session_state.haircut
-        st.caption('AI-reviewed inputs active.' if matches else 'Manual overrides: current inputs differ from the last AI-reviewed scenario.')
+        st.caption('Recorded scenario inputs active.' if matches else 'Manual overrides: current inputs differ from the last recorded scenario.')
     st.download_button('Download committee run',json.dumps({'result':r,'ai_record':applied},indent=2),file_name='committee-run.json')

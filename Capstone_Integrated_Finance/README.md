@@ -29,7 +29,7 @@ The start script installs the full pinned requirements-lock.txt. The shorter req
 1. Open Committee. Read both recommendations, the corporate value and the research allocation.
 2. For the ordinary cross-component demonstration, set the annual growth haircut to 20 percentage points and leave WACC at 10%. Observe the contradiction and infeasible portfolio result. This is NOT the locked experiment.
 3. Uncheck the SGOV reserve proxy. A literal-mandate implementation cannot be selected.
-4. Open AI scenario review. Supply the narrative, download the exact prompt, then call the Purdue API or validate a pasted response. Review the quotation, causal claims, assumptions and uncertainties. Explain your challenge before applying the scenario. Download the evidence record.
+4. Open Scenario analysis. Supply the narrative, download the exact prompt, then call the Purdue API or validate a pasted response. Review the quotation, causal claims, assumptions and uncertainties. Explain your challenge before applying the scenario. Download the evidence record.
 5. Return to Committee and export the run. Manual overrides are identified if they differ from the last reviewed AI scenario.
 
 The AI is load-bearing: its interpretation supplies the corporate growth haircut and WACC used by the valuation, which changes the investment constraint. Numerical calculations remain deterministic. A manual baseline is available for transparency, not presented as an AI-completed run.
@@ -60,3 +60,7 @@ Purdue API setup: set `GENAI_API_KEY` and `GENAI_MODEL` in the launching termina
 The locked record is complete. The package is not submission-complete until video URLs, actual transcripts and Brightspace attachments are complete. No grade is guaranteed. Editions A/B are not submitted under the current assignment.
 
 The app and written evidence were published on December 8, 2026 in commit `b232911af22bd72a088dfbcb5c2cc0796df05505`. See [START_HERE.md](START_HERE.md) for the remaining recording/submission steps.
+
+## December 10 audit
+
+See [rubric audit](docs/rubric-audit.md) and [data lineage](docs/data-lineage.md). Run `.venv/bin/python audit_checks.py` for supplemental source matching, known-answer checks and sensitivity evidence. The numerical engines and original changed-input artifacts remain unchanged. Nine tests, static checks and the updated live interface passed. If macOS has offloaded this folder, download it fully or extract a fresh repository ZIP into a local folder before setup.

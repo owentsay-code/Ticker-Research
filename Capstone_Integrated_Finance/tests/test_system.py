@@ -44,7 +44,7 @@ class SystemTests(unittest.TestCase):
     def test_ai_review_is_bound_to_each_response(self):
         from streamlit.testing.v1 import AppTest
         at=AppTest.from_file(str(Path(__file__).resolve().parents[1]/'app.py')).run(timeout=30)
-        at.segmented_control(key='page').set_value('AI scenario review').run()
+        at.segmented_control(key='page').set_value('Scenario analysis').run()
         at.button(key='load_ai').click().run()
         self.assertTrue(at.button(key='apply_ai').disabled)
         at.text_area(key='review').set_value('Test review only: quote checked and numerical stresses are assumptions.').run()
@@ -54,7 +54,7 @@ class SystemTests(unittest.TestCase):
         at.segmented_control(key='page').set_value('Committee').run()
         self.assertEqual(at.number_input(key='wacc').value,11.5)
         self.assertEqual(at.number_input(key='haircut').value,5.0)
-        at.segmented_control(key='page').set_value('AI scenario review').run()
+        at.segmented_control(key='page').set_value('Scenario analysis').run()
         at.button(key='load_ai').click().run()
         self.assertFalse(at.checkbox(key='approved').value)
         self.assertTrue(at.button(key='apply_ai').disabled)

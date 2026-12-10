@@ -23,5 +23,6 @@ Contradiction detected: {stress['cross_component_contradiction']}.
 Strict mandate FAIL in every case. Action: DEFER implementation, 0% delegated. System: REVISE before decision use.
 Prices through {base['information_through']}; frozen corporate inputs from Project 1, not reverified current financial statements.
 '''
+text += '\nMaterial baseline inputs: WACC 10%; growth 45/30/20/15/10%; terminal growth 3.5%; hypothetical transmission 50%; proposed loss budget 4%; incremental annual costs 25 bps; SGOV reserve proxy enabled. Corporate balance-sheet date July 26, 2026; forecast assumptions September 24, 2026; decision snapshot October 22, 2026. Detailed definitions and limitations: ../docs/data-lineage.md.\n'
 (root/'outputs/visible-output.md').write_text(text)
 print(text)

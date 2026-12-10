@@ -14,3 +14,5 @@ Contradiction detected: True.
 
 Strict mandate FAIL in every case. Action: DEFER implementation, 0% delegated. System: REVISE before decision use.
 Prices through 2026-09-30; frozen corporate inputs from Project 1, not reverified current financial statements.
+
+Material baseline inputs: WACC 10%; growth 45/30/20/15/10%; terminal growth 3.5%; hypothetical transmission 50%; proposed loss budget 4%; incremental annual costs 25 bps; SGOV reserve proxy enabled. Corporate balance-sheet date July 26, 2026; forecast assumptions September 24, 2026; decision snapshot October 22, 2026. Detailed definitions and limitations: ../docs/data-lineage.md.
