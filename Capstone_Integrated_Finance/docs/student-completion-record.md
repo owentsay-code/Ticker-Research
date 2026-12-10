@@ -19,3 +19,8 @@ Owen stated: “for the other ones, I was in class and would always work with my
 ## Recommendation and remaining deliverables
 
 Owen confirmed DEFER action / REVISE system on December 8. There is no outstanding AI-off prediction or general AI signoff task. The current assignment does not require Edition A/B or research-evolution submission. Update: three uploads received. Durations are 5:38, 10:39 and 6:59; Video 2 needs shortening to at most 10:00. Remaining submission work: corrected captions/transcripts, audiovisual verification and timestamps, final frozen manifest and matching Brightspace attachments/receipt.
+
+
+## Transcript review — complete
+
+On December 10, 2026, the student reviewed the three timestamped transcripts generated from their supplied MP4s and confirmed: “I reviewed them and they look good.” This records student review of wording; YouTube caption-track correction and verification of required visual elements remain separate checks.
