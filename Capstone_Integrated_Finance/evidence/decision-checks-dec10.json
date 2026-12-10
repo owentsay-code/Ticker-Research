@@ -1,0 +1,114 @@
+{
+  "source_url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm",
+  "annual_revenue_source": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm",
+  "checked_on": "2026-12-10",
+  "opening_inputs_millions": {
+    "cash": 22443,
+    "securities": 76926,
+    "ar": 63059,
+    "inventory": 31575,
+    "prepaid": 3409,
+    "ppe": 14285,
+    "intangibles": 2998,
+    "other_assets": 105577,
+    "ap": 15059,
+    "accrued": 26960,
+    "debt": 33366,
+    "other_liabilities": 15903,
+    "equity": 228984,
+    "revenue": 302970
+  },
+  "opening_input_matches": true,
+  "shares_billions": 24.285,
+  "terminal_growth_sensitivity_at_10pct_wacc": [
+    {
+      "terminal_growth": 0.025,
+      "explicit": 1102.283477075808,
+      "terminal_fcff": 407.4428962252934,
+      "terminal": 5432.571949670578,
+      "pv_terminal": 3373.199762603508,
+      "ev": 4475.483239679316,
+      "bridge": 66.003,
+      "equity": 4541.486239679316,
+      "per_share": 187.0078748066426,
+      "terminal_share": 0.753706266330518
+    },
+    {
+      "terminal_growth": 0.035,
+      "explicit": 1102.283477075808,
+      "terminal_fcff": 409.7263831209548,
+      "terminal": 6303.482817245458,
+      "pv_terminal": 3913.966890764699,
+      "ev": 5016.250367840507,
+      "bridge": 66.003,
+      "equity": 5082.253367840507,
+      "per_share": 209.27541148200564,
+      "terminal_share": 0.7802574839281117
+    },
+    {
+      "terminal_growth": 0.045,
+      "explicit": 1102.283477075808,
+      "terminal_fcff": 412.0098700166162,
+      "terminal": 7491.088545756657,
+      "pv_terminal": 4651.376610984505,
+      "ev": 5753.660088060313,
+      "bridge": 66.003,
+      "equity": 5819.6630880603125,
+      "per_share": 239.640234221137,
+      "terminal_share": 0.8084204731935403
+    }
+  ],
+  "value_excluding_marketable_equities": 207.5137067259834,
+  "continuous_minimum_equity_for_return_floor": 0.3613177133233736,
+  "continuous_transmission_boundary_at_4pct_budget": 0.20895774216207819,
+  "original_5pct_grid_transmission_boundary": 0.18875033394804294,
+  "one_pct_grid": {
+    "base_feasible": 528,
+    "growth_stress_feasible": 0,
+    "minimum_equity": 0.37,
+    "minimum_variance_weights": [
+      0.4,
+      0.22,
+      0.0,
+      0.38
+    ]
+  },
+  "references": [
+    {
+      "Portfolio": "Equal weight",
+      "Net return (%)": 3.651,
+      "Volatility (%)": 6.5134,
+      "SGOV (%)": 25.0,
+      "VGIT (%)": 25.0,
+      "VCIT (%)": 25.0,
+      "ACWI (%)": 25.0,
+      "Model verdict": "FAIL: Research net return floor",
+      "Mandate verdict": "FAIL"
+    },
+    {
+      "Portfolio": "60/40 reference (proposed benchmark)",
+      "Net return (%)": 6.7913,
+      "Volatility (%)": 11.5367,
+      "SGOV (%)": 0.0,
+      "VGIT (%)": 0.0,
+      "VCIT (%)": 40.0,
+      "ACWI (%)": 60.0,
+      "Model verdict": "FAIL: Diversified fund cap, Reserve under selected interpretation, Research signal equity cap",
+      "Mandate verdict": "FAIL"
+    },
+    {
+      "Portfolio": "Constrained research portfolio",
+      "Net return (%)": 5.7309,
+      "Volatility (%)": 6.7143,
+      "SGOV (%)": 40.0,
+      "VGIT (%)": 20.0,
+      "VCIT (%)": 0.0,
+      "ACWI (%)": 40.0,
+      "Model verdict": "PASS",
+      "Mandate verdict": "FAIL"
+    }
+  ],
+  "maximum_net_return_at_growth_stress_cap": 0.03243947230122569,
+  "verdict": "Default growth stress remains infeasible on 1% grid and in continuous maximum-return bound. DEFER / REVISE unchanged.",
+  "limits": "Bounds use frozen estimates and SGOV proxy; no probability or empirical transmission estimate. Original prediction/result untouched."
+}

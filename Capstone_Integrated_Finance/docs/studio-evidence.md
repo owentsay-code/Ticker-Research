@@ -4,7 +4,7 @@
 
 | Claim | Decision use | Component | Source/as-of | Convention/units | Calculation/output | Test/result | Owner | Reversal trigger |
 |---|---|---|---|---|---|---|---|---|
-| Base value $209.28 is assumption-dependent | Do not treat as market evidence | Project 1 DCF | Inherited September 24 inputs; not reverified | FCFF USD bn; shares bn | outputs/base.json | Statement reconciliation passes; terminal share 78.03% | Analyst | Verified facts or assumptions change |
+| Base value $209.28 is assumption-dependent | Do not treat as market evidence | Project 1 DCF | September 24 assumptions; live historical inputs verified December 10 | FCFF USD bn; shares bn | outputs/base.json | Statement reconciliation passes; terminal share 78.03% | Analyst | Verified facts or assumptions change |
 | Base research weights 40/20/0/40 | Conditional comparison only | Project 2 | Prices through September 2026 | Monthly returns, annualized means/covariance | outputs/base.json | Reproduces preserved model | Analyst | New prices/costs/policy |
 | Corporate stress invalidates investment-only candidate | Defer implementation | Integration adapter | Hypothetical growth stress | 20 pp haircut, 50% transmission, 4% loss budget | outputs/cross_component_growth_stress.json | Effective cap 15.10%; infeasible | Analyst/committee | Approved different mapping or objectives |
 | Literal reserve fails | Prevent authorization | Mandate | Original Lab 13 mandate | Cash/direct bills vs ETF shares | original-mandate.md | Strict mode has no feasible portfolio | Committee | Implement eligible reserve and retest |
@@ -31,4 +31,4 @@
 | 2 | Reserve proxy mistaken for compliant implementation | ETF shares vs explicit mandate wording | Portfolio cannot satisfy payout reserve policy | Inspect proposed holdings, eligible cash/direct bills and payout controls | Committee implements reserve and retests before allocation |
 | 3 | AI narrative meaning/units accepted without challenge | Initial equity-premium assertion unsupported | Unjustified shocks propagate through both models | Compare quote and assumptions to source, run semantic challenge and invalid-output tests | Analyst reviews; block invalid output and retain corrections |
 
-No claim of independent confirmation comes from two outputs sharing the same inherited inputs. The integration test checks propagation, not source truth. The student's videos and independent reviewer cold run are still needed to establish personal ownership and external usability.
+No claim of independent confirmation comes from two outputs sharing the same inherited inputs. The integration test checks propagation, not source truth. The student reported a successful peer README check on the peer's own computer and completed in-class peer work; see `student-completion-record.md`. The videos remain to demonstrate personal explanation and operation.

@@ -4,7 +4,7 @@ Prepared December 1, 2026. This is an evidence record with explicit unfinished i
 
 ## Sources and boundary
 
-Project 1 corporate code and Project 2 investment code are copied unchanged under `reused/`. `evidence/reuse-provenance.json` records original local paths and hashes. Public Project 2 engine was compared byte-for-byte with the local source and matched. Corporate financial values are inherited course inputs; linked SEC/issuer sources exist inside the reused model, and a targeted December 8 primary-source spot-check is recorded in source-spot-check.md; it is not a full audit. Prices end September 2026 and the inherited information date is October 22, 2026. See original mandate/data cards and `docs/methods.md`.
+Project 1 corporate code and Project 2 investment code are copied unchanged under `reused/`. `evidence/reuse-provenance.json` records original local paths and hashes. Public Project 2 engine was compared byte-for-byte with the local source and matched. Corporate financial values are inherited course inputs; linked SEC/issuer sources exist inside the reused model, and the December 10 verification reconciles every live opening input and share proxy to primary filings (`corporate-input-verification.md`). Forecast assumptions remain judgments. Prices end September 2026 and the inherited information date is October 22, 2026. See original mandate/data cards and `docs/methods.md`.
 
 The current course checklist was downloaded from https://github.com/CinderZhang/FIN43900-Fall2026/blob/main/projects/major-project-student-checklist.md. The assignment pasted by the student controls capstone-specific requirements. Editions A/B are not submitted. The student supplied the 400-point rubric on December 10: Decision-ready >=360, Strong >=340, Developing >=280, Minimal >=160. The due date remains student-reported.
 
@@ -56,13 +56,13 @@ Machine evidence: `outputs/locked-result.json` includes exact inputs, outputs, d
 
 ## Limits and decision effects
 
-Base feasibility does not override the literal mandate failure. Corporate stress transmission is an unapproved assumption, not issuer look-through or causal estimation; bond co-stress is absent. Source facts need independent verification, and return/risk estimates are unstable. Current action is DEFER implementation; system verdict is REVISE. Reversal requires the conditions in the memo. Test success alone does not justify approval.
+Base feasibility does not override the literal mandate failure. Corporate stress transmission is an unapproved assumption, not issuer look-through or causal estimation; bond co-stress is absent. The frozen live corporate inputs have been checked against primary filings; a refresh would require revalidation, and return/risk estimates are unstable. Current action is DEFER implementation; system verdict is REVISE. Reversal requires the conditions in the memo. Test success alone does not justify approval.
 
 ## Runtime and studio evidence
 
 The running Streamlit agent interface verified baseline rendering, live growth-stress infeasibility, loading the authentic Purdue response, and propagation of its reviewed inputs to the committee screen. See `evidence/runtime-check.json`. The runtime review text was explicitly a test, not student signoff. The actual Purdue scenario (5 pp haircut and 11.5% WACC) gives a 24.6121% effective equity cap and no feasible grid portfolio; exact results are in `outputs/ai-scenario.json`.
 
-The evidence graph, interface audit and exactly-three-risk failure budget are in `studio-evidence.md`. They are formative supporting evidence, not extra graded submissions. Source calibration and independent human cold review remain explicit limitations.
+The evidence graph, interface audit and exactly-three-risk failure budget are in `studio-evidence.md`. They are formative supporting evidence, not extra graded submissions. Economic calibration remains a limitation. The student-reported peer README check is documented in `student-completion-record.md`.
 
 ## December 8 continuation and final checks
 
@@ -85,3 +85,9 @@ The standalone investment engine's 36-return window changes weights from 40/20/0
 An illustrative joint shock of losses of 1% SGOV, 5% VGIT, 8% VCIT and 20% ACWI produces a 9.4% loss on baseline weights, exceeding the proposed 4% budget. These chosen losses have no assigned probability. The app's equity-only scenario is therefore not a comprehensive portfolio loss limit. This supports DEFER / REVISE and a requirement for approved multi-asset stress testing.
 
 After wording changes, all nine tests passed (1.120 seconds); static checking passed in three source files; the running app confirmed baseline and recorded-scenario application. Evidence: `test-log-final-dec10.txt`, `typecheck-dec10.txt`, `runtime-check-dec10.json`. These are agent-performed checks, not an independent human cold run. No numerical engine or original changed-input artifact was altered.
+
+## Student confirmation and strengthened decision evidence
+
+The AI-off prediction requirement is complete: the pre-run declaration, immutable prediction, execution and diagnosis are retained. On December 10, the student also reported that a fellow student checked the README on their own computer and “everything was good to go,” and confirmed completing in-class peer work. See `student-completion-record.md` for exact statements and scope. Earlier paragraphs describe the agent's checks; they do not negate the separately reported peer check.
+
+Every live corporate opening field and the diluted share proxy now reconcile to primary filings; see `corporate-input-verification.md`. `decision_checks.py` adds a 1%-grid check and an independent continuous maximum-return bound. At the default growth-stress cap, maximum net return is only 3.244%, below the 5.5% floor: infeasibility is not merely a coarse-grid artifact. Terminal growth 2.5–4.5% gives an illustrative $187.01–$239.64 value range at 10% WACC. Comparator results and exact feasibility boundaries are in `decision-robustness.md`. These checks passed; the original locked prediction/result and numerical engines remain unchanged.

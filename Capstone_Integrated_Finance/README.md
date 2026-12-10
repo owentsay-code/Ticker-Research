@@ -53,7 +53,7 @@ The AI is load-bearing: its interpretation supplies the corporate growth haircut
 
 Run checks with `.venv/bin/python -m unittest discover -s tests -v`. Regenerate ordinary results with `.venv/bin/python build_report.py`. Neither command executes the reserved locked WACC experiment. The completed experiment preserved the student’s declared AI-off prediction in a verified GitHub commit before its run. See `docs/locked-result.md`.
 
-Data boundary: corporate assumptions inherited from September 24, 2026 course work; prices through September 30, available October 22. No claim is made that inherited financial facts were independently refreshed. Their verification is a condition for decision use. Preparation date: December 1, 2026.
+Data boundary: corporate assumptions inherited from September 24, 2026 course work; prices through September 30, available October 22. Every live opening corporate input and share proxy was reconciled to primary filings on December 10. This verifies the frozen snapshot without refreshing it. Preparation date: December 1, 2026.
 
 Purdue API setup: set `GENAI_API_KEY` and `GENAI_MODEL` in the launching terminal; `.env.example` is documentation, not an auto-loaded file. Never commit credentials. The manual protocol records the actual access failure, exact prompts, responses and review. Consult [RCAC's API guide](https://docs.rcac.purdue.edu/services/genai/api/).
 
@@ -64,3 +64,5 @@ The app and written evidence were published on December 8, 2026 in commit `b2329
 ## December 10 audit
 
 See [rubric audit](docs/rubric-audit.md) and [data lineage](docs/data-lineage.md). Run `.venv/bin/python audit_checks.py` for supplemental source matching, known-answer checks and sensitivity evidence. The numerical engines and original changed-input artifacts remain unchanged. Nine tests, static checks and the updated live interface passed. If macOS has offloaded this folder, download it fully or extract a fresh repository ZIP into a local folder before setup.
+
+The AI-off prediction and peer README check are recorded in [student completion record](docs/student-completion-record.md). See [decision robustness](docs/decision-robustness.md) for finer-grid verification, valuation sensitivities and comparators. Run `.venv/bin/python decision_checks.py` to reproduce those supplemental checks.

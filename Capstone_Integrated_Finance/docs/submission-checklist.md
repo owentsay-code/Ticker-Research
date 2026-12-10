@@ -2,7 +2,7 @@
 
 | Requirement | Evidence/status |
 |---|---|
-| Runnable Python web app and stranger README | Implemented; tests in evidence/test-log.txt; cold-run record in validation document |
+| Runnable Python web app and stranger README | Nine current tests and runtime checks pass; student reports successful peer README check on peer's computer; see student-completion-record.md |
 | Reuse rather than third standalone system | Two preserved engines, hashes and integration adapter |
 | Material corporate → investment input | Corporate scenario loss controls ACWI cap and feasible set |
 | Load-bearing Purdue generative AI | API implementation plus authentic manual interaction; see validation record |
@@ -23,3 +23,5 @@
 Current course checklist retrieved from the course repository on December 1, 2026. Its opening explicitly supersedes older PDF/Edition instructions: Markdown; no Edition A/B submissions; YouTube links. No newer capstone checklist was found in local text search or the user's public repository inventory. The student supplied rubric tiers on December 10: Decision-ready 360, Strong 340, Developing 280, Minimal 160 (out of 400).
 
 Locked prediction, remote verification, run and comparison are complete. Remaining sequence: record videos and actual transcripts → freeze and verify all manifest links → attach identical Markdown files to Brightspace and retain receipt.
+
+Student completion record: AI-off prediction confirmed before the original run; peer README check on another computer and in-class peer work reported complete December 10. No additional AI-off exercise is listed in the supplied capstone requirements.

@@ -16,3 +16,7 @@ Strict mandate FAIL in every case. Action: DEFER implementation, 0% delegated. S
 Prices through 2026-09-30; frozen corporate inputs from Project 1, not reverified current financial statements.
 
 Material baseline inputs: WACC 10%; growth 45/30/20/15/10%; terminal growth 3.5%; hypothetical transmission 50%; proposed loss budget 4%; incremental annual costs 25 bps; SGOV reserve proxy enabled. Corporate balance-sheet date July 26, 2026; forecast assumptions September 24, 2026; decision snapshot October 22, 2026. Detailed definitions and limitations: ../docs/data-lineage.md.
+
+## Completed changed-input result (read from the preserved record)
+
+WACC 10% to 12%, other baseline inputs fixed: $209.275411 to $158.257700 per share; 24.378264% decline; effective equity cap 32.816119%; zero feasible grid portfolios. Action DEFER / system REVISE unchanged. Original prediction, publication-before-run evidence and error diagnosis: [completed record](../docs/locked-result.md). This summary does not rerun or replace that experiment.

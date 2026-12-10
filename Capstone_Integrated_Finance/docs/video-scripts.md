@@ -103,7 +103,7 @@ Open browser tabs in this order: **README → APP → AI ORIGINAL → AI CHALLEN
 
 **SAY:**
 
-> The saved final test run passed nine tests, including the review reset, invalid quotations, invalid shared inputs, and the cross-component contradiction. These were automated checks, not an independent human review.
+> The saved final test run passed nine tests, including the review reset, invalid quotations, invalid shared inputs, and the cross-component contradiction. Those are automated checks. Separately, a fellow student checked my README on their own computer and it worked, as recorded in my completion statement.
 >
 > For the locked experiment, my declared AI-off prediction was committed to GitHub before the run. WACC increased from ten to twelve percent, with the other base inputs held fixed. The recorded value fell about twenty-four-point-four percent, and feasible portfolios fell from fourteen to zero.
 >
@@ -197,7 +197,7 @@ Open **README → APP → METHODS → SYSTEM CODE → AI CODE → TESTS → PRED
 
 > I have restored the baseline inputs, so these are manual overrides of the last AI scenario. Now I am removing the research reserve proxy. The app no longer selects a portfolio, because this instrument universe does not implement the literal reserve requirement.
 >
-> The saved nine-test run also checks invalid prices, nonfinite shared inputs, invalid AI output, baseline reproduction, and the review controls. The final local runtime and static checks passed. An earlier cloud-offloaded copy caused runtime timeouts; a fully local copy resolved that issue. These checks establish specific software behavior, not investment suitability or independent human reproduction.
+> The saved nine-test run also checks invalid prices, nonfinite shared inputs, invalid AI output, baseline reproduction, and the review controls. The final local runtime and static checks passed. An earlier cloud-offloaded copy caused runtime timeouts; a fully local copy resolved that issue. A fellow student also checked the README on their own computer successfully. These checks support usability, not investment suitability.
 
 ### 7. Locked evidence and limits — approximately 6:45–7:50
 
@@ -207,9 +207,9 @@ Open **README → APP → METHODS → SYSTEM CODE → AI CODE → TESTS → PRED
 
 > The locked experiment is separate from both live demonstrations. The prediction was published before the saved WACC change from ten to twelve percent. Value fell twenty-four-point-four percent, the equity cap fell to about thirty-two-point-eight percent, and the feasible set became empty. The record preserves the prediction and explains its errors. I am not replacing that evidence with a new run.
 >
-> The main limitations are frozen source data, a contestable transmission rule, a coarse allocation grid, unstable historical estimates, and omitted joint bond and liquidity stresses. The completed software checks do not resolve those economic limitations.
+> The main limitations are frozen source data, a contestable transmission rule, a coarse allocation grid, unstable historical estimates, and omitted joint bond and liquidity stresses. A supplemental one-percent allocation grid and a continuous return bound confirm that the default growth-stress failure is not just caused by grid rounding. Those checks do not establish economic calibration.
 >
-> My recommendation is to defer investment implementation and revise the system. Approval would require an eligible reserve, approved policy, verified inputs, defensible stress assumptions, operating controls, and independent reproduction.
+> My recommendation is to defer investment implementation and revise the system. Approval would require an eligible reserve, approved policy, verified inputs, defensible stress assumptions, operating controls, and acceptance testing of the revised system.
 
 ---
 
@@ -273,7 +273,7 @@ Open **APP → AI CORRECTED → LOCKED RESULT**. Restore the baseline. **The fir
 >
 > I would reconsider investment implementation after establishing the eligible reserve, approving the benchmark and loss policy, verifying current inputs, validating or replacing the stress mapping, and demonstrating feasibility under approved assumptions.
 >
-> I would reconsider system approval after independent reproduction, review of the completed locked evidence and AI correction, and documented operating controls. Those controls include quarterly compliance reviews, annual rebalancing, and approval before exceeding the turnover limit. New data failures, broken reconciliation, misrepresented source meaning, or policy breaches would suspend reliance.
+> The changed-input record, AI correction and peer README check are complete. I would reconsider system approval after revised assumptions and operating controls pass committee acceptance testing. Those controls include quarterly compliance reviews, annual rebalancing, and approval before exceeding the turnover limit. New data failures, broken reconciliation, misrepresented source meaning, or policy breaches would suspend reliance.
 
 ### 6. Committee ask — approximately 4:55–5:15
 
@@ -283,7 +283,7 @@ Open **APP → AI CORRECTED → LOCKED RESULT**. Restore the baseline. **The fir
 
 > The fund has a ten-year planning horizon and a rolling five-year return objective. Supplemental checks show that changing the estimation window changes the allocation substantially, and an illustrative joint fund shock loses nine-point-four percent. Those findings reinforce the need for revisions.
 >
-> My committee request is to authorize revisions and independent review. The system can support discussion today, but it should receive no allocation authority. Revisit that decision only when the reserve, policy, evidence, and operating conditions are met.
+> My committee request is to authorize revisions and committee acceptance testing. The system can support discussion today, but it should receive no allocation authority. Revisit that decision only when the reserve, policy, evidence, and operating conditions are met.
 
 ---
 
