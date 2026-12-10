@@ -18,4 +18,4 @@ Owen stated: “for the other ones, I was in class and would always work with my
 
 ## Recommendation and remaining deliverables
 
-Owen confirmed DEFER action / REVISE system on December 8. There is no outstanding AI-off prediction or general AI signoff task. The current assignment does not require Edition A/B or research-evolution submission. Remaining submission work: three actual recordings, corrected captions/transcripts, video URLs/durations/timestamps, final frozen manifest and matching Brightspace attachments/receipt.
+Owen confirmed DEFER action / REVISE system on December 8. There is no outstanding AI-off prediction or general AI signoff task. The current assignment does not require Edition A/B or research-evolution submission. Update: three uploads received. Durations are 5:38, 10:39 and 6:59; Video 2 needs shortening to at most 10:00. Remaining submission work: corrected captions/transcripts, audiovisual verification and timestamps, final frozen manifest and matching Brightspace attachments/receipt.

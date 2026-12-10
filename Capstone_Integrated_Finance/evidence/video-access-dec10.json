@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-10T19:44:25.024689+00:00",
+  "method": "Unauthenticated YouTube watch-page HTTP request; extracted ytInitialPlayerResponse metadata. Web browsing tool could not access pages; direct HTTP succeeded.",
+  "scope": "Metadata access and duration check, not a full audiovisual review. No verification yet of face visibility, opening disclosures, live-app opening, or caption accuracy.",
+  "videos": [
+    {
+      "video": 1,
+      "url": "https://youtu.be/12JQkXPEcWM",
+      "title": "FIN43900 Capstone \u2014 Video 1: Building the System with AI \u2014 Owen Tsay",
+      "duration_seconds": 338,
+      "duration": "5:38",
+      "limit_seconds": 360,
+      "within_limit": true,
+      "logged_out_player_status": "OK",
+      "caption_tracks": [
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "url": "https://youtu.be/CLFOX0Qy46c",
+      "title": "2. FIN43900 Capstone \u2014 Video 2: Technical Overview \u2014 Owen Tsay",
+      "duration_seconds": 639,
+      "duration": "10:39",
+      "limit_seconds": 600,
+      "within_limit": false,
+      "logged_out_player_status": "OK",
+      "caption_tracks": []
+    },
+    {
+      "video": 3,
+      "url": "https://youtu.be/xLwdgURddYw",
+      "title": "FIN43900 Capstone \u2014 Video 3: Committee Presentation \u2014 Owen Tsay",
+      "duration_seconds": 419,
+      "duration": "6:59",
+      "limit_seconds": 480,
+      "within_limit": true,
+      "logged_out_player_status": "OK",
+      "caption_tracks": []
+    }
+  ]
+}
