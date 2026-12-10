@@ -1,0 +1,72 @@
+Video 3 transcript
+Source: local speech-to-text transcription of the supplied MP4; reviewed for obvious recognition errors.
+Duration: 6:58. Timestamps mark the start of each recognized passage.
+
+[00:02] Hi there, my name is Owen Tsay and this is my capstone project video 3.
+[00:08] Just a quick disclaimer. I used OpenAI Codex, GPT-6 for implementation.
+[00:14] Testing and drafting and Purdue gen AI studio Gemma model for narrative scenario interpretation the analysis and decision are mine.
+[00:23] However, this is education not investment advice.
+[00:27] So my recommendation has two parts first would be to defer investment implementation.
+[00:32] and.
+[00:34] delegate zero percent of the fictional Cedar Grove fund to this process and.
+[00:38] Second would just be revised the system before approving it for decision use. This is not an instruction to liquidate exit.
+[00:45] Existing holdings because those holdings have not been supplied.
+[00:49] The system is useful because it exposes a conflict between a corporate stress and a portfolio proposal.
+[00:55] However unresolved mandate and evidence gaps prevent allocation authority today.
+[01:01] So we're gonna go to the baseline allocation.
+[01:07] Which is here and then return to the top so.
+[01:13] The baseline research portfolio holds a 40% global equities.
+[01:16] I am now reducing each annual corporate growth assumption by 20 percentage points while holding the discount rate.
+[01:25] so I'm going to.
+[01:30] Just to me and then keep everything else the same so.
+[01:38] corporate values fall from about.
+[01:41] $209 and to 98 dollars per share under the assumed transmission rule that decline becomes an equity.
+[01:48] stress loss of about.
+[01:50] 26.5 percent with a 4 percent portfolio loss budget the system allows only about.
+[01:56] 15.1 percent equities the original 40 percent equity allocation.
+[02:01] Breaches that limit no portfolio on the five point grid satisfies all of the selected rules that is useful decision result.
+[02:09] The committee needs to examine these assumptions and policy trade-offs rather than accept an allocation that kind of hides the conflict.
+[02:19] So just take a quick look at the literal mandate fail.
+[02:23] so there's also a.
+[02:26] Separate mandate problem even without.
+[02:32] Sorry, let me just do this real quick so.
+[02:35] there.
+[02:38] There is also a separate mandate problem even without the corporate stress the fictional fund requires.
+[02:43] $60,000 for its next four quarterly scholarship payments and eligible cash or direct Treasury bills.
+[02:48] The research model uses SGOV shares as a proxy that does not satisfy the literal reserve wording.
+[02:59] Here we go. Sorry.
+[03:10] Benchmark approval risk policy turnover controls payout execution and stress liquidity.
+[03:16] Also remain unresolved or unverified a mathematically feasible research allocation would not by itself resolve those requirements.
+[03:27] now.
+[03:31] AI contributed a narrative interpretation and proposed stress inputs.
+[03:36] The original explanation was challenged because delayed orders do not establish a higher equity risk premium.
+[03:42] The revision identifies the numerical shocks as assumptions and acknowledges.
+[03:47] Uncertainty about the discount rate the correction is documented and was AI assisted.
+[03:52] Passing the quotation and format guard does not establish economic truth.
+[03:58] Now a separate locked experiment tested a discount rate change my declared AI off prediction.
+[04:05] Was committed before the run?
+[04:08] increasing WACC from 10 to 12 percent reduced value by about.
+[04:13] 24.4 percent and eliminated feasible grid portfolios.
+[04:18] The predicted decline was supported while the record explains the incorrect.
+[04:24] Recommendation labels and terminal growth approximation in my prediction the two-part recommendation remained unchanged.
+[04:36] I'm gonna go back to the committee committee conditions and reversals.
+[04:47] Here we go.
+[04:50] So these results do not establish future returns stress probabilities or a causal relationship between NVIDIA's valuation and global equity losses.
+[04:59] The 50% transmission factor and 4% loss budget are proposed assumptions. The scenario also omits.
+[05:06] simultaneous losses in bonds and the reserve proxy.
+[05:10] Corporate values depend heavily on terminal value and the source inputs are frozen educational data.
+[05:18] Um, I would reconsider investment implementation after establishing an eligible reserve approving the benchmark and loss policy.
+[05:26] Verifying current inputs validating or replacing the stress mapping and demonstrating feasibility under approved assumptions.
+[05:34] The changed input record AI correction and peer readme check are complete.
+[05:39] I would reconsider system approval after revised assumptions and operating controls pass committee acceptance testing.
+[05:46] those controls include quarterly compliance reviews annual rebalancing and.
+[05:52] Approval before exceeding the turnover limit new data failures broken reconciliation.
+[05:57] Misrepresented source meaning or policy breaches would suspend reliance.
+[06:03] So the fund has a 10-year planning horizon.
+[06:14] The fund has a 10-year planning horizon and a rolling five-year return objective.
+[06:19] supplemental checks show that changing the estimation window.
+[06:23] Changes the allocations substantially and an illustrative joint fund shock loses.
+[06:30] 9.4% those findings reinforce the need for revision.
+[06:34] My committee request is to authorize revisions and committee acceptance testing the system can support.
+[06:42] Discussion today, but it should receive no allocation authority.
+[06:47] Revisit that decision only when the reserve policy evidence and operating conditions are met. Thank you very much.

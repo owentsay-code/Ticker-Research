@@ -1,0 +1,74 @@
+Video 1 transcript
+Source: local speech-to-text transcription of the supplied MP4; reviewed for obvious recognition errors.
+Duration: 5:38. Timestamps mark the start of each recognized passage.
+
+[00:01] Hi there, this is my Capstone Project 3, video number one.
+[00:08] Just a disclaimer, I used OpenAI Codex GPT-6 for implementation, testing, and drafting,
+[00:14] and Purdue Gen. AI Studio Gemma model for narrative scenario interpretation, the analysis.
+[00:21] and decision are mine, and this is education, not investment advice.
+[00:25] So this Capstone connects my NVIDIA corporate finance project with my Cedar Grove investment.
+[00:32] management project.
+[00:33] I re-used the original corporate valuation and investment engines and their source hashes.
+[00:38] are preserved in the evidence folder.
+[00:40] The new integration layer passes a corporate downside result into the portfolio's equity.
+[00:44] constraint.
+[00:45] That connection matters because a portfolio that passes the investment model by itself.
+[00:50] can become infeasible once the corporate stress is included.
+[00:54] Now this is my app and I'm going to quickly just go to scenario analysis and here we go.
+[01:01] So the generative component interprets a hypothetical narrative about cloud customers delaying AI.
+[01:07] infrastructure orders.
+[01:09] It proposes a causal explanation and bounded growth and discount rate assumptions.
+[01:14] The valuation and portfolio calculations are still deterministic code.
+[01:20] Now the saved interaction used Purdue, the saved interaction used Purdue's authenticated.
+[01:26] browser route.
+[01:27] An unauthenticated API access check returned a 401 response and no API key was configured.
+[01:34] The documented manual route preserves the exact prompt, original output, challenge,
+[01:39] and revision.
+[01:40] I'm showing that saved interaction rather than claiming to make a new AI call here.
+[01:47] So now we're going to go to the AI original output.
+[01:52] So here where it says mechanism, the original answer described increased uncertainty as increasing.
+[01:57] the equity risk premium.
+[01:59] Delayed orders alone do not establish that relationship or its size.
+[02:03] The challenge asked the model to separate an inferred stress from a fact established.
+[02:07] by the narrative.
+[02:09] The revised answer kept a five percentage point growth haircut and 11.5% WACC.
+[02:16] It explicitly identified them as assumed stress parameters.
+[02:20] It also acknowledged that the narrative does not establish the direction or magnitude of.
+[02:24] a discount rate change or how long the postponement lasts.
+[02:28] This challenge and explanation were AI assisted.
+[02:31] They are separate from my declared AI off prediction in the locked experiment.
+[02:34] The correction improved the interpretation.
+[02:37] It did not turn the numerical shock into a calibrated forecast.
+[02:44] We're going to go back to the app, sorry about that, and then go to, perfect.
+[03:03] So this is deliberately altered in demonstration, not an authentic AI response.
+[03:11] I inserted a quotation that is absent from the source.
+[03:13] The guard rejects it and the scenario cannot be applied.
+[03:16] The guard also checks fields, numerical bounds, and data types.
+[03:20] These checks detect structural problems, but they cannot establish whether the financial.
+[03:24] reasoning is sound.
+[03:26] So right here is where I loaded the recorded Purdue response and loading the authentic.
+[03:34] saved response past the guard, but it still requires a written review and this confirmation.
+[03:39] before application.
+[03:40] A new response clears the earlier approval.
+[03:43] This prevents previous review from accidentally approving a different output.
+[03:48] So now we're going to go to my tabs and the locked changed-input prediction.
+[04:00] Here we go.
+[04:06] The saved final test run passed nine tests, including the review reset, invalid quotations,.
+[04:13] invalid shared inputs, and the cross component contradiction.
+[04:16] Those are automated checks separately.
+[04:18] A fellow student checked me on my README on their own computer, and it also worked.
+[04:25] For the locked experiment, my declared AI off prediction was committed to GitHub before.
+[04:29] the run.
+[04:30] WACC increased from 10 to 12% while with the other base inputs held fixed.
+[04:35] The recorded value fell about 24.4% and feasible portfolios fell from 14 to zero.
+[04:43] Now my predicted 20 to 30% decline was supported.
+[04:46] However, my prediction used the wrong recommendation labels and approximated terminal growth incorrectly.
+[04:51] growth incorrectly.
+[04:53] The result document diagnoses those differences while preserving my original words.
+[04:57] The actual recommendations remain defer the action and revise the system.
+[05:03] I'm showing the completed record, not rerunning it.
+[05:11] That was here.
+[05:14] So AI helped build the system and interpret a narrative, but the evidence still needs.
+[05:19] financial judgment.
+[05:21] My responsibility is to explain the assumptions, acknowledge the corrections, and defend why.
+[05:26] this system remains a research tool rather than an authorized allocation process.

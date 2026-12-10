@@ -1,0 +1,119 @@
+Video 2 transcript
+Source: local speech-to-text transcription of the supplied MP4; reviewed for obvious recognition errors.
+Duration: 10:38. Timestamps mark the start of each recognized passage.
+
+[00:01] Hi there, this is Owen Tsay, and this is my capstone project video too.
+[00:06] Just a quick disclaimer, I used OpenAI Codex GPT-6 for implementation, testing, and drafting,
+[00:12] and then Purdue GenAI Studio Gemma model for narrative scenario interpretation.
+[00:22] The analysis and decision are mine, however this is education, not investment advice.
+[00:28] So first of all, we're going to open the app through this, and this will pull up my app.
+[00:34] This is integrated cedar grove application.
+[00:37] The readme specifies python 3.14 and the command bash run.sh.
+[00:43] That script installs the pinned dependencies and launches Streamlit.
+[00:47] I have already started the app, and this is its local address.
+[00:51] The ordinary calculations use the included frozen data and run without an API key.
+[00:56] The app has three workspaces, committee, scenario analysis, and evidence.
+[01:04] Now we're going to stay on the app for now, and we're going to scroll down and expand.
+[01:11] We're going to expand this, perfect.
+[01:21] So at baseline, WACC is 10% and the growth haircut is zero.
+[01:25] The corporate model produces about $209.28 per share.
+[01:30] This is a model valuation, not the current stock price.
+[01:36] The reused corporate engine projects five periods of operating results in free cash flow to the.
+[01:42] firm.
+[01:43] It discounts those cash flows at WACC, adds a terminal value, bridges enterprise and value.
+[01:49] to equity value using net cash, and divides by shares outstanding.
+[01:55] The statement table exposes revenue, operating earnings, free cash flow, and the balance.
+[02:01] sheet reconciliation gap.
+[02:08] The baseline growth rates are 45, 30, 20, 15, and 10% with terminal growth of 3.5%.
+[02:18] About 78% of the enterprise value comes from the terminal value, so the result depends.
+[02:24] heavily on long run assumptions.
+[02:31] So this is just the investment engine estimates returns and risks from 59 months returns, 59.
+[02:39] monthly returns.
+[02:40] It uses annualized arithmetic means and sample covariance with 25 basis points of incremental.
+[02:47] annual costs on this run.
+[02:50] It searches allocations in five percentage point increments and selects the lowest estimated.
+[02:54] variance among feasible candidates.
+[02:57] The research return floor is 5.5% based on the assumed 2.5% inflation rate plus 3%.
+[03:06] A momentum rule can further restrict equities.
+[03:10] This is a discrete research search, not a guarantee of future returns or continuous optimum.
+[03:20] Switch back to the app really quick.
+[03:23] Now at a baseline, 14 portfolios pass the selected research rules.
+[03:31] The chosen weights are 40% SGOV, 20% VGIT, 0% VCIT, and 40% ACWI.
+[03:43] The literal mandate still fails because the SGOV fund is being used only as a reserve.
+[03:48] proxy.
+[03:49] The shares are not cash or direct treasury bills.
+[03:52] Now we're going to go over here to my system code.
+[04:02] So here's a material connection between the models.
+[04:05] Corporate value decline is multiplied by a hypothetical transmission factor to create.
+[04:10] an equity stress loss.
+[04:12] The portfolio loss budget divided by that stress loss sets a corporate equity cap.
+[04:17] The effective cap is smaller of the limit and the existing investment signal cap.
+[04:22] Let me just show that really quick.
+[04:30] Annual growth.
+[04:31] Put this at 20.
+[04:43] So the default 50% transmission and 4% loss budget are proposed assumptions.
+[04:48] They are not measured NVIDIA exposure inside ACWI or approved committee policy.
+[04:54] So after you just saw me subtract the 20 percentage points from each annual growth.
+[04:58] assumption while holding WACC at 10%, the corporate value falls to about $98.40.
+[05:08] The effective equity cap falls to about 15.1% and there are zero feasible research portfolios.
+[05:16] The investment only candidate wanted 40% equities, which breaches the added corporate limit.
+[05:20] limit.
+[05:21] The system reports the contradiction instead of silently relaxing a rule.
+[05:27] No feasible portfolios means none on this grid satisfy the selected rules together.
+[05:32] It does not prove that every possible investment strategy is impossible.
+[05:36] So let me restore this to zero.
+[05:40] And then we are going to open up another tab for my AI code.
+[05:44] So this is my AI code.
+[05:47] Check out the interpret scenario and then the validate output.
+[05:53] And now we're going to go back to the app and go to scenario analysis.
+[06:00] Perfect.
+[06:03] So the file component dot PY, which I was just talking about right here, contains the Purdue.
+[06:08] call in interpret scenario and the guard invalidate output.
+[06:13] Then AI interprets the narrative and proposes bounded inputs.
+[06:16] It does not calculate the portfolio or authorized trades.
+[06:21] Now I'm loading the rec recorded Purdue response right here.
+[06:29] It proposes a 5% growth haircut and 11.5% WACC.
+[06:43] The interpretation was corrected to acknowledge that the narrative does not establish those.
+[06:47] numbers or the direction of a discount rate change.
+[06:50] The source quote and numerical bounds pass the guard, but a person must still review.
+[06:57] meaning the assumptions, the meaning and assumptions.
+[07:05] Now I'm applying this as a hypothetical stress after reviewing those limitations.
+[07:10] The inputs now flow into the corporate valuation and the investment constraint.
+[07:15] The equity cap is about 24.6% with no feasible grid.
+[07:27] That is why the AI component is load bearing.
+[07:29] It's reviewed interpretation changes inputs that affect the decision calculation.
+[07:35] It does not establish the likelihood of the scenario.
+[07:38] And I'm going to go back here.
+[07:41] Now we're going to take off the research only.
+[07:48] And then we're going to show that.
+[07:56] And then I'm going to recheck that and then go to my tests, which is right.
+[08:17] So I restored the baseline inputs.
+[08:21] So there are manual overrides of the last AI scenario.
+[08:23] Now I'm removing the research reserve proxy.
+[08:28] The app no longer selects a portfolio because the instrument universe does not implement.
+[08:32] the literal reserve requirement.
+[08:34] The saved nine test run also checks invalid prices, invalid AI output, baseline reproduction.
+[08:45] and the review controls.
+[08:47] The final local runtime and static checks passed.
+[08:50] An earlier cloud offloaded copy caused a runtime timeouts, a fully local copy resolve the.
+[08:58] issue.
+[08:59] My student also checked the README on their own computer successfully.
+[09:02] These checks supported usability, not the investment suitability over here to the prediction.
+[09:16] Yeah.
+[09:18] So this is the prediction.
+[09:20] And then here is my locked result.
+[09:22] The locked experiment is separate from both live demonstrations.
+[09:26] The prediction was published before the saved WACC change from 10 to 12%.
+[09:30] Value fell 24.4%.
+[09:34] The equity cap fell to about 32.8% and the feasible set became empty.
+[09:40] The record preserves the prediction and explains its errors.
+[09:44] I am not replacing that evidence with a new run.
+[09:48] The main limitations are frozen source data, a contestable transmission rule, a course allocation.
+[09:55] grid, unstable historical estimates and omitted joint bond and liquidity stresses.
+[10:02] A supplemental 1% allocation grid and a continuous return bound confirm that default growth stress.
+[10:10] failure is not just caused by grid rounding.
+[10:13] Those checks do not establish economic calibration.
+[10:16] My recommendation is to defer investment implementation and revise the system.
+[10:20] Approval would require an eligible reserve, approved policy, verified inputs, defense.
+[10:26] stress assumptions, operating controls and acceptance testing of the revised system.
+[10:32] Thank you very much.
